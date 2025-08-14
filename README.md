@@ -26,3 +26,13 @@ We would appreciate your feedback on Compose/Web and Kotlin/Wasm in the public S
 If you face any issues, please report them on [YouTrack](https://youtrack.jetbrains.com/newIssue?project=CMP).
 
 You can open the web application by running the `:composeApp:wasmJsBrowserDevelopmentRun` Gradle task.
+
+### Navigation
+
+1. Add navigation lib in `composeApp/build.gradle.kts`
+2. Add Serialization plugin and libs in `shared/build.gradle.kts`
+3. Add NavHost in `composeApp/src/commonMain/kotlin`
+4. Handle anchor links in `composeApp/src/wasmMain/kotlin`
+
+Reference:
+https://www.jetbrains.com/help/kotlin-multiplatform-dev/compose-navigation-routing.html
